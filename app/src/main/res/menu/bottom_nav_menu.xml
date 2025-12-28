@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Меню для нижней навигации приложения Ростелеком -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Главный экран (Домой) -->
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="@string/menu_home" />
+
+    <!-- Профиль пользователя -->
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_profile"
+        android:title="@string/menu_profile" />
+
+    <!-- Платежи и счета -->
+    <item
+        android:id="@+id/paymentsFragment"
+        android:icon="@drawable/ic_payments"
+        android:title="@string/menu_payments" />
+
+    <!-- История использования -->
+    <item
+        android:id="@+id/usageFragment"
+        android:icon="@drawable/ic_usage"
+        android:title="@string/menu_usage" />
+
+    <!-- Поддержка -->
+    <item
+        android:id="@+id/supportFragment"
+        android:icon="@drawable/ic_support"
+        android:title="@string/menu_support" />
+
+</menu>

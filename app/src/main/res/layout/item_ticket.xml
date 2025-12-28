@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardUseCompatPadding="true"
+    app:cardElevation="2dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="?attr/colorOutlineVariant"
+    app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Large">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <!-- Тема -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/ticket_subject_text_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/ticket_status_text_view"
+            android:layout_marginEnd="10dp"
+            tools:text="Не работает интернет"/>
+
+        <!-- Статус как chip -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/ticket_status_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="6dp"
+            android:textAppearance="@style/TextAppearance.Material3.LabelMedium"
+            android:textColor="?attr/colorOnPrimary"
+            android:background="@drawable/bg_ticket_chip_open"
+            android:maxLines="1"
+            app:layout_constraintTop_toTopOf="@id/ticket_subject_text_view"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="ОТКРЫТО"/>
+
+        <!-- Описание (коротко) -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/ticket_description_text_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            app:layout_constraintTop_toBottomOf="@id/ticket_subject_text_view"
+            app:layout_constraintStart_toStartOf="@id/ticket_subject_text_view"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="Скорость упала вечером, пропадает соединение каждые 10 минут..."/>
+
+        <!-- Дата (внизу справа, чтобы не “шумела”) -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/ticket_date_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textAppearance="@style/TextAppearance.Material3.BodySmall"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            app:layout_constraintTop_toBottomOf="@id/ticket_description_text_view"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:text="25.12.2025 16:40"/>
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/ticket_hint_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Нажмите, чтобы открыть"
+            android:textAppearance="@style/TextAppearance.Material3.BodySmall"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            app:layout_constraintTop_toBottomOf="@id/ticket_date_text_view"
+            app:layout_constraintStart_toStartOf="@id/ticket_date_text_view"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

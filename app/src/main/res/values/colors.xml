@@ -1,0 +1,21 @@
+<resources>
+
+    <!-- Brand -->
+    <color name="brand_primary">#1E3A8A</color>      <!-- deep blue -->
+    <color name="brand_primary_dark">#172554</color>
+    <color name="brand_secondary">#93C5FD</color>
+
+    <!-- Backgrounds -->
+    <color name="background_main">#F5F7FB</color>
+    <color name="surface_card">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- States -->
+    <color name="success">#2E7D32</color>
+    <color name="error">#B3261E</color>
+
+</resources>

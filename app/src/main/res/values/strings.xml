@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Имя приложения -->
+    <string name="app_name">Rostelecom</string>
+    <!-- Общие -->
+    <string name="content_description_loading">
+        Загрузка данных, пожалуйста подождите
+    </string>
+
+    <!-- Профиль -->
+    <string name="profile_logout">Выйти из аккаунта</string>
+
+    <string name="content_description_profile_full_name">
+        Полное имя пользователя, для которого отображаются данные профиля
+    </string>
+    <string name="content_description_profile_phone">
+        Номер телефона, привязанный к учетной записи пользователя
+    </string>
+    <string name="content_description_profile_email">
+        Адрес электронной почты пользователя
+    </string>
+    <string name="content_description_profile_swipe_refresh">
+        Потяните вниз, чтобы обновить данные профиля пользователя
+    </string>
+    <string name="content_description_profile_logout_button">
+        Кнопка выхода из учетной записи пользователя
+    </string>
+
+    <!-- Платежи -->
+    <string name="payments_title">Платежи и счета</string>
+
+    <string name="content_description_payments_title">
+        Заголовок экрана с историей платежей и счетов
+    </string>
+    <string name="content_description_payments_swipe_refresh">
+        Потяните вниз, чтобы обновить список платежей
+    </string>
+    <string name="content_description_payments_list">
+        Список платежей пользователя, прокручиваемый по вертикали
+    </string>
+
+    <!-- Использование услуг -->
+    <string name="usage_title">История использования услуг</string>
+
+    <string name="content_description_usage_title">
+        Заголовок экрана с историей использования услуг
+    </string>
+    <string name="content_description_usage_period">
+        Текущий период, за который отображается использование услуг
+    </string>
+    <string name="content_description_usage_swipe_refresh">
+        Потяните вниз, чтобы обновить данные об использовании услуг
+    </string>
+    <string name="content_description_usage_list">
+        Список записей об использовании услуг, прокручиваемый по вертикали
+    </string>
+
+    <!-- Поддержка -->
+    <string name="support_title">Поддержка и обращения</string>
+    <string name="support_subject_hint">Тема обращения</string>
+    <string name="support_description_hint">Опишите вашу проблему или вопрос</string>
+    <string name="support_create_ticket">Отправить обращение</string>
+
+    <string name="content_description_support_title">
+        Заголовок экрана поддержки и обращений
+    </string>
+    <string name="content_description_support_subject_input">
+        Поле ввода темы обращения в поддержку
+    </string>
+    <string name="content_description_support_description_input">
+        Поле ввода текста обращения в поддержку
+    </string>
+    <string name="content_description_support_create_ticket_button">
+        Кнопка отправки обращения в службу поддержки
+    </string>
+    <string name="content_description_support_swipe_refresh">
+        Потяните вниз, чтобы обновить список обращений в поддержку
+    </string>
+    <string name="content_description_support_tickets_list">
+        Список обращений в поддержку, прокручиваемый по вертикали
+    </string>
+    <string name="menu_home">Главная</string>
+    <string name="menu_profile">Профиль</string>
+    <string name="menu_payments">Платежи</string>
+    <string name="menu_usage">Использование</string>
+    <string name="menu_support">Поддержка</string>
+
+    <string name="app_logo">Логотип приложения Ростелеком</string>
+    <string name="login">Вход</string>
+    <string name="login_subtitle">Введите номер телефона и пароль, чтобы войти</string>
+    <string name="phone_hint">Номер телефона</string>
+    <string name="password_hint">Пароль</string>
+    <string name="content_description_login_phone_input">Поле ввода номера телефона для входа</string>
+    <string name="content_description_login_password_input">Поле ввода пароля для входа</string>
+    <string name="content_description_login_button">Кнопка входа в личный кабинет</string>
+    <string name="content_description_login_error_text">Текст с ошибкой входа</string>
+
+    <!-- Home screen content descriptions -->
+    <string name="content_description_user_name">
+        Полное имя пользователя, для которого отображаются данные главного экрана
+    </string>
+    <string name="content_description_swipe_refresh_contracts">
+        Потяните вниз, чтобы обновить список договоров
+    </string>
+    <string name="content_description_contracts_list">
+        Список договоров пользователя, прокручиваемый по вертикали
+    </string>
+
+</resources>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Элемент списка договора на главном экране (Material 3 card) -->
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardUseCompatPadding="true"
+    app:cardElevation="6dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="?attr/colorOutlineVariant"
+    app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Large"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <!-- Номер договора -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/contract_number_text_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+            android:textColor="?attr/colorOnSurface"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/status_text_view"
+            android:layout_marginEnd="10dp"
+            tools:text="Договор CNT-0001" />
+
+        <!-- Статус как “чип” -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/status_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="6dp"
+            android:textAppearance="@style/TextAppearance.Material3.LabelMedium"
+            android:textColor="?attr/colorOnPrimary"
+            android:background="@drawable/bg_status_chip_active"
+            android:maxLines="1"
+            app:layout_constraintTop_toTopOf="@id/contract_number_text_view"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="АКТИВЕН" />
+
+        <!-- Адрес -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/address_text_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:maxLines="2"
+            android:ellipsize="end"
+            app:layout_constraintTop_toBottomOf="@id/contract_number_text_view"
+            app:layout_constraintStart_toStartOf="@id/contract_number_text_view"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="Moscow, Tverskaya 1" />
+
+        <!-- Небольшая подсказка снизу (можно оставить, можно убрать) -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/contract_hint_text_view"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Посмотреть подключённые услуги"
+            android:textAppearance="@style/TextAppearance.Material3.BodySmall"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            app:layout_constraintTop_toBottomOf="@id/address_text_view"
+            app:layout_constraintStart_toStartOf="@id/address_text_view"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
