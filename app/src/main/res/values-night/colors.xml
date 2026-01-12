@@ -1,0 +1,20 @@
+<resources>
+
+    <color name="brand_primary">#3B82F6</color>         <!-- чуть ярче, чем #1E3A8A -->
+    <color name="brand_primary_dark">#1D4ED8</color>
+    <color name="brand_secondary">#93C5FD</color>
+
+    <!-- Backgrounds / Surfaces (ключевое!) -->
+    <color name="background_main">#0B1220</color>       <!-- фон экрана -->
+    <color name="surface_card">#111827</color>          <!-- карточки -->
+
+    <!-- Text (если где-то используешь @color/text_*) -->
+    <color name="text_primary">#E5E7EB</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- States -->
+    <color name="success">#22C55E</color>
+    <color name="error">#FCA5A5</color>
+
+</resources>
